@@ -4,9 +4,19 @@ Written 30 November 2026 at the end of the build, updated 2 December once it
 was live. The trip is 5–20 June 2027.
 
 **State:** live at **https://orlando-2027.netlify.app**, deployed from the
-private repo `campos532/orlando-2027` on every push to `main`. 608 tests
-across 40 files, `tsc --noEmit` clean, `vite build` succeeds. The wait-time
-collector is running on GitHub Actions every 30 minutes.
+**public** repo `campos532/orlando-2027-app` on every push to `main`. 642
+tests across 41 files, `tsc --noEmit` clean, `vite build` succeeds. The
+wait-time collector runs on GitHub Actions every 15 minutes.
+
+**Two repositories, on purpose.** `campos532/orlando-2027` is private and
+holds the real development history — 82 commits, with the prices and your
+work email in them. It is an archive and nothing deploys from it.
+`campos532/orlando-2027-app` is public, starts from a single clean commit
+authored by a GitHub noreply address, and is the one that matters: it is
+public so that GitHub's scheduler actually serves the collector's cron, which
+it never once did while the repo was private. The cost of that is that the
+trip dates and hotels are readable by anyone, and the prices were stripped
+before it was opened up.
 
 ```bash
 npm install && npm run dev
@@ -28,7 +38,7 @@ swap suggestion is scored against — reaches your phone through three steps, an
 it is worth knowing all three, because for the first two days only the first
 one was running and the other two were missing entirely.
 
-1. `collect-waits` (`collector/collect.mjs`, at :07 and :37) polls every park
+1. `collect-waits` (`collector/collect.mjs`, every 15 minutes) polls every park
    and appends raw readings to `data/waits/*.ndjson`. Its commits say
    `[skip ci]` on purpose: Netlify would otherwise rebuild 48 times a day and
    exhaust its 300 free build minutes within a week.
@@ -61,7 +71,7 @@ you find out in June. The trip screen now shows how many readings the dataset
 holds and when it was last built, so you can sanity-check it at a glance.
 
 The other way a schedule goes quiet is contention. Both jobs run on odd
-minutes (:07, :37, 05:19) rather than on the hour or half hour, because those
+minutes (:03, :18, :33, :48, 05:19) rather than round ones, because those
 are the minutes every cron on GitHub crowds into and a scheduled run that
 arrives during a load spike is dropped rather than queued. If you ever edit
 the cron, keep the awkward minutes.
@@ -73,10 +83,12 @@ push to `main`. `netlify.toml` carries the build command, publish directory,
 Node version, an SPA fallback and the cache headers the service worker needs,
 so there is nothing to configure by hand.
 
-**Not GitHub Pages**, and this is worth remembering if you ever wonder why:
-Pages needs a public repo or a paid plan, and this repo is private because
-`docs/` holds your itinerary. `.github/workflows/pages.yml` is kept but set to
-manual-only; it works unchanged if you ever make the repo public.
+**Not GitHub Pages**, although it would now work: Pages needs a public repo
+or a paid plan, and the deploying repo is public since 2 December 2026.
+Netlify was set up first, is configured and working, and moving gains nothing.
+`.github/workflows/pages.yml` is kept and set to manual-only. Do not run it
+casually — two hosts serving the same app is how you end up debugging a phone
+that is pinned to the wrong one.
 
 `base: './'` means a sub-path is fine, so any static host over HTTPS works if
 you want to move. HTTPS is the part that matters: without it the app cannot be

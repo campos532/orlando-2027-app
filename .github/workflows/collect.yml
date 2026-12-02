@@ -1,8 +1,10 @@
-# Every 30 minutes, not 15, because this repo is PRIVATE: scheduled workflows
-# only get unmetered minutes on a public repo, and the private free tier is
-# 2,000 minutes a month. Quarter-hourly (~2,880 runs) would exceed it; half-
-# hourly (~1,440) fits. Make the repo public and this can go back to '*/15'.
-# The trip itinerary in docs/ is why it is private.
+# Samples every park's wait times and files the readings away.
+#
+# Every 15 minutes, which this repository can afford because it is PUBLIC:
+# scheduled workflows get unmetered Actions minutes on a public repo, and the
+# private free tier's 2,000 a month would not have covered this cadence. The
+# repo was private at first and this job ran half-hourly for that reason; the
+# prices and contact details were stripped before it was opened up.
 #
 # This job is only the first half of the pipeline. It appends raw readings to
 # data/waits/ and stops; the app never reads those files. aggregate-waits folds
@@ -10,20 +12,18 @@
 # imports. Collecting without aggregating fills the repo and changes nothing on
 # the phones, which is exactly what happened for the first two days.
 #
-# GitHub may delay or silently drop scheduled ticks under load, so expect gaps.
-# It also DISABLES scheduled workflows after 60 days of repository inactivity,
-# and this job's own commits do not reset that clock — push something monthly.
+# The minutes are odd on purpose. :00, :15, :30 and :45 are where every cron on
+# GitHub crowds, and a scheduled run arriving during a load spike is dropped
+# rather than queued. While this repo was private, not one scheduled run was
+# served in seven hours on two different expressions.
 #
-# :07 and :37 rather than '*/30', which fires on the hour and the half hour.
-# Those are the two minutes every cron on GitHub crowds into, and a scheduled
-# run that arrives during a load spike is dropped rather than queued. The first
-# half-hourly schedule here produced no runs at all in six hours; odd minutes
-# are the documented way out. The exact minute does not matter to this job —
-# it samples queues, it does not meet a deadline.
+# GitHub may still delay or drop ticks under load, so expect gaps. It also
+# DISABLES scheduled workflows after 60 days of repository inactivity, and this
+# job's own commits do not reset that clock — push something monthly.
 name: collect-waits
 on:
   schedule:
-    - cron: '7,37 * * * *'
+    - cron: '3,18,33,48 * * * *'
   workflow_dispatch:
 
 permissions:
