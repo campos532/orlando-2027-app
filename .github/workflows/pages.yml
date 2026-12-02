@@ -1,0 +1,57 @@
+# Publishes the built app to GitHub Pages.
+#
+# MANUAL ONLY, and it will NOT work on this repository as things stand.
+# GitHub Pages needs a PUBLIC repository or a paid plan. This repo is private
+# (the trip itinerary lives in docs/), so Pages is unavailable on the free tier
+# and Settings -> Pages offers only "Upgrade or make this repository public".
+#
+# It is kept, rather than deleted, because it works unchanged the moment the
+# repo is made public or the account is upgraded — then set
+# Settings -> Pages -> Source to "GitHub Actions" and run this workflow.
+#
+# For a private repo on a free plan, host the build somewhere that deploys from
+# private GitHub repos at no cost. Cloudflare Pages and Netlify both do. The
+# build is a folder of static files with a relative `base`, so any static host
+# over HTTPS works. HTTPS is the part that matters: without it the app cannot be
+# added to an iPhone home screen, and that is the whole delivery mechanism.
+name: pages
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Never cancel a deploy half way; let the running one finish and queue behind it.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      # The build script runs tsc --noEmit first, so a type error never reaches the two phones.
+      - run: npm run build
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

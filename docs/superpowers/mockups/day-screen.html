@@ -1,0 +1,195 @@
+<h2>The day screen — three directions</h2>
+<p class="subtitle">Same moment in all three: <strong>Monday 7 June 2027, 10:42am, Epic Universe, no Express.</strong> You rope-dropped on early entry and did three rides, you're running 35 minutes behind, and Mine-Cart Madness has just dropped to 15 minutes two minutes' walk away. Which one do you want in your hand at 10:42?</p>
+
+<style>
+.ph-row{display:flex;gap:22px;flex-wrap:wrap;justify-content:center;margin:28px 0 8px}
+.ph{width:300px;flex:0 0 300px}
+.ph-screen{background:#0d1117;border:9px solid #23262d;border-radius:30px;overflow:hidden;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#e6edf3;height:580px;
+  display:flex;flex-direction:column;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.ph-bar{display:flex;justify-content:space-between;font-size:11px;padding:9px 14px 5px;color:#8b949e;flex:0 0 auto}
+.ph-head{padding:2px 14px 10px;border-bottom:1px solid #21262d;flex:0 0 auto}
+.ph-head .d{font-size:17px;font-weight:650}
+.ph-head .p{font-size:11.5px;color:#8b949e;margin-top:2px}
+.ph-body{flex:1 1 auto;overflow:hidden;padding:10px 12px}
+.nudge{background:linear-gradient(135deg,#1f3a24,#15301c);border:1px solid #2ea04366;border-radius:11px;padding:9px 11px;margin-bottom:11px}
+.nudge .t{font-size:11px;color:#56d364;font-weight:700;letter-spacing:.4px}
+.nudge .n{font-size:13.5px;font-weight:650;margin:3px 0 2px}
+.nudge .s{font-size:11px;color:#9fb3a5}
+.nudge .btns{display:flex;gap:6px;margin-top:8px}
+.nudge button{flex:1;font-size:11px;padding:5px;border-radius:7px;border:0;font-weight:650}
+.b-go{background:#2ea043;color:#fff}
+.b-no{background:#21262d;color:#8b949e}
+.tl{position:relative;padding-left:52px;font-size:12px}
+.tl .it{position:relative;padding:6px 0 7px;border-bottom:1px solid #161b22}
+.tl .tm{position:absolute;left:-52px;top:7px;width:44px;text-align:right;font-size:10.5px;color:#6e7681;font-variant-numeric:tabular-nums}
+.tl .nm{font-size:12.5px}
+.tl .mt{font-size:10.5px;color:#6e7681;margin-top:1px}
+.done .nm{color:#484f58;text-decoration:line-through}
+.done .mt{color:#3d444d}
+.pin{color:#d29922}
+.nowline{display:flex;align-items:center;gap:7px;margin:9px 0 9px -52px;padding-left:0}
+.nowline .dot{width:7px;height:7px;border-radius:50%;background:#f85149;margin-left:30px}
+.nowline .ln{flex:1;height:1px;background:#f8514955}
+.nowline .lb{font-size:9.5px;color:#f85149;font-weight:700;letter-spacing:.5px}
+.spill{margin-top:9px;background:#1c1917;border:1px dashed #3d444d;border-radius:9px;padding:7px 9px;font-size:10.5px;color:#8b949e}
+.bigcard{background:#161b22;border:1px solid #30363d;border-radius:13px;padding:14px;text-align:center}
+.bigcard .lbl{font-size:10px;letter-spacing:1.4px;color:#58a6ff;font-weight:700}
+.bigcard .ttl{font-size:21px;font-weight:700;margin:7px 0 3px;line-height:1.15}
+.bigcard .sub{font-size:11.5px;color:#8b949e}
+.statrow{display:flex;justify-content:center;gap:16px;margin:13px 0 4px}
+.stat .v{font-size:20px;font-weight:700}
+.stat .k{font-size:9.5px;color:#6e7681;letter-spacing:.5px}
+.acts{display:flex;gap:7px;margin-top:13px}
+.acts button{flex:1;padding:9px;border-radius:9px;border:0;font-size:12px;font-weight:650}
+.later{margin-top:12px}
+.later .h{font-size:9.5px;letter-spacing:1.1px;color:#6e7681;font-weight:700;margin-bottom:5px}
+.later .r{display:flex;justify-content:space-between;font-size:11.5px;padding:5px 0;border-bottom:1px solid #161b22}
+.later .r span:last-child{color:#6e7681;font-size:10.5px}
+.map{position:relative;height:272px;border-radius:11px;overflow:hidden;
+  background:radial-gradient(circle at 30% 35%,#1b3a2e,#122218 60%,#0d1117)}
+.map .path{position:absolute;border-top:2px dashed #30363d}
+.pinm{position:absolute;transform:translate(-50%,-50%);font-size:9.5px;font-weight:700;
+  padding:3px 6px;border-radius:9px;white-space:nowrap}
+.p-lo{background:#2ea043;color:#fff}
+.p-md{background:#9e6a03;color:#fff}
+.p-hi{background:#8b2c2c;color:#fff}
+.me{position:absolute;transform:translate(-50%,-50%);width:15px;height:15px;border-radius:50%;
+  background:#58a6ff;border:3px solid #0d1117;box-shadow:0 0 0 5px #58a6ff33}
+.sheet{margin-top:-14px;position:relative;background:#161b22;border:1px solid #30363d;border-radius:14px 14px 0 0;padding:9px 12px 12px}
+.grab{width:34px;height:4px;background:#30363d;border-radius:2px;margin:0 auto 9px}
+.cap{font-size:11px;color:#8b949e;text-align:center;margin-top:9px;min-height:30px}
+</style>
+
+<div class="ph-row">
+
+  <!-- ============ A: TIMELINE ============ -->
+  <div class="ph">
+    <div class="ph-screen">
+      <div class="ph-bar"><span>10:42</span><span>86°F · ▮▮▮</span></div>
+      <div class="ph-head">
+        <div class="d">Mon 7 June · Day 3</div>
+        <div class="p">Epic Universe · no Express · closes 10pm</div>
+      </div>
+      <div class="ph-body">
+        <div class="nudge">
+          <div class="t">⚡ WORTH SWAPPING</div>
+          <div class="n">Mine-Cart Madness — 15 min</div>
+          <div class="s">Usually 55 now · 2 min walk · saves ~38 min</div>
+          <div class="btns"><button class="b-go">Do it now</button><button class="b-no">Not now</button></div>
+        </div>
+        <div class="tl">
+          <div class="it done"><div class="tm">8:02</div><div class="nm">Mario Kart: Bowser's Challenge</div><div class="mt">early entry · waited 10</div></div>
+          <div class="it done"><div class="tm">8:51</div><div class="nm">Yoshi's Adventure</div><div class="mt">waited 20</div></div>
+          <div class="it done"><div class="tm">9:40</div><div class="nm">Stardust Racers</div><div class="mt">waited 45 — ran long</div></div>
+          <div class="nowline"><div class="dot"></div><div class="ln"></div><div class="lb">NOW · 35 MIN BEHIND</div></div>
+          <div class="it"><div class="tm">10:50</div><div class="nm">Hiccup's Wing Gliders</div><div class="mt">25 min · 4 min walk</div></div>
+          <div class="it"><div class="tm pin">11:30</div><div class="nm"><span class="pin">◆</span> Meet Mario &amp; Luigi</div><div class="mt">11:30–11:45 · fixed</div></div>
+          <div class="it"><div class="tm">12:10</div><div class="nm">Lunch — Toadstool Cafe</div><div class="mt">45 min</div></div>
+          <div class="it"><div class="tm pin">1:40</div><div class="nm"><span class="pin">◆</span> The Untrainable Dragon</div><div class="mt">show · fixed</div></div>
+        </div>
+        <div class="spill">⚠ Monsters Unchained no longer fits. Drop it, or move to Tue 8?</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ B: NEXT CARD ============ -->
+  <div class="ph">
+    <div class="ph-screen">
+      <div class="ph-bar"><span>10:42</span><span>86°F · ▮▮▮</span></div>
+      <div class="ph-head">
+        <div class="d">Epic Universe</div>
+        <div class="p">3 done · 6 to go · 35 min behind</div>
+      </div>
+      <div class="ph-body">
+        <div class="bigcard">
+          <div class="lbl">DO THIS NEXT</div>
+          <div class="ttl">Mine-Cart Madness</div>
+          <div class="sub">SUPER NINTENDO WORLD</div>
+          <div class="statrow">
+            <div class="stat"><div class="v" style="color:#56d364">15</div><div class="k">MIN WAIT</div></div>
+            <div class="stat"><div class="v">2</div><div class="k">MIN WALK</div></div>
+            <div class="stat"><div class="v" style="color:#8b949e">55</div><div class="k">USUAL</div></div>
+          </div>
+          <div class="sub" style="margin-top:8px">Pulled forward from 4:20pm —<br>it's never this short</div>
+          <div class="acts">
+            <button style="background:#2ea043;color:#fff">In the queue</button>
+            <button style="background:#21262d;color:#8b949e">Skip</button>
+          </div>
+        </div>
+        <div class="later">
+          <div class="h">THEN</div>
+          <div class="r"><span>Hiccup's Wing Gliders</span><span>25 min</span></div>
+          <div class="r"><span class="pin">◆ Meet Mario &amp; Luigi</span><span>11:30</span></div>
+          <div class="r"><span>Lunch — Toadstool Cafe</span><span>12:10</span></div>
+          <div class="r"><span class="pin">◆ The Untrainable Dragon</span><span>1:40</span></div>
+          <div class="r" style="opacity:.45"><span>Monsters Unchained</span><span>won't fit</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ C: MAP FIRST ============ -->
+  <div class="ph">
+    <div class="ph-screen">
+      <div class="ph-bar"><span>10:42</span><span>86°F · ▮▮▮</span></div>
+      <div class="ph-head">
+        <div class="d">Epic Universe</div>
+        <div class="p">Tap a pin · green = short right now</div>
+      </div>
+      <div class="ph-body" style="padding:10px 10px 0">
+        <div class="map">
+          <div class="path" style="left:18%;top:46%;width:55%"></div>
+          <div class="path" style="left:30%;top:30%;width:40%;transform:rotate(38deg)"></div>
+          <div class="pinm p-lo" style="left:38%;top:33%">Mine-Cart 15</div>
+          <div class="pinm p-hi" style="left:69%;top:22%">Mario Kart 70</div>
+          <div class="pinm p-md" style="left:72%;top:58%">Hiccup's 25</div>
+          <div class="pinm p-hi" style="left:30%;top:71%">Ministry 85</div>
+          <div class="pinm p-md" style="left:57%;top:84%">Stardust 40</div>
+          <div class="pinm p-lo" style="left:20%;top:55%">Yoshi 10</div>
+          <div class="me" style="left:31%;top:40%"></div>
+        </div>
+        <div class="sheet">
+          <div class="grab"></div>
+          <div class="nudge" style="margin-bottom:9px">
+            <div class="t">⚡ 2 MIN FROM YOU</div>
+            <div class="n">Mine-Cart Madness — 15 min</div>
+            <div class="s">Usually 55 · saves ~38 min</div>
+          </div>
+          <div class="later" style="margin-top:0">
+            <div class="h">PLANNED NEXT</div>
+            <div class="r"><span>Hiccup's Wing Gliders</span><span>10:50</span></div>
+            <div class="r"><span class="pin">◆ Meet Mario &amp; Luigi</span><span>11:30</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="options" style="margin-top:4px">
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>Timeline</h3>
+      <p>The whole day at a glance, with a now-line showing how far behind you are and what's about to fall off the end. Best for "are we OK?" — but you read it rather than glance at it.</p>
+    </div>
+  </div>
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>Next card <em>(my pick)</em></h3>
+      <p>One answer, big, with the reasoning visible so you can overrule it. Readable at arm's length in bright sun while walking. The rest of the day is there underneath when you want it.</p>
+    </div>
+  </div>
+  <div class="option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>Map first</h3>
+      <p>Best sense of what's near you, and you've said location matters. But it needs real park maps I'd have to source, and it answers "what's around?" better than "what now?"</p>
+    </div>
+  </div>
+</div>
+
+<p class="subtitle" style="margin-top:18px">These aren't exclusive — B as the home screen with A one swipe away is very doable, and C could come later. Tell me which feels right in your hand, and what's wrong with it.</p>

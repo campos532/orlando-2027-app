@@ -1,0 +1,51 @@
+# Netlify deploys this app from a PRIVATE GitHub repo, which its free tier allows
+# and GitHub Pages does not. Connect the repo once at app.netlify.com and Netlify
+# reads everything below — there is nothing to fill in by hand.
+#
+# What matters is that the result is served over HTTPS: without an HTTPS origin an
+# installable web app cannot be added to an iPhone home screen, and the home screen
+# is the whole delivery mechanism for this one.
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Match the Node the collector workflow uses, so a build never differs from CI.
+  NODE_VERSION = "20"
+
+# The app has no URL routing — screens are React state, so every visit is "/".
+# This catch-all is a safety net for a stray deep link or a relaunch from the home
+# screen: Netlify only applies it when no real file matches, so hashed assets,
+# sw.js and the manifest still serve normally.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# The service worker must never be served stale, or `registerType: 'autoUpdate'`
+# cannot ship an update — the phone would keep running whatever it cached first.
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/registerSW.js"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/manifest.webmanifest"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+    # Netlify guesses application/octet-stream for .webmanifest. Safari is
+    # usually forgiving, but the wrong type is a known way to end up with a
+    # home-screen bookmark instead of a standalone app, which is the whole point.
+    Content-Type = "application/manifest+json"
+
+# Vite fingerprints everything in assets/, so those are safe to cache forever.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

@@ -1,0 +1,50 @@
+# Every 30 minutes, not 15, because this repo is PRIVATE: scheduled workflows
+# only get unmetered minutes on a public repo, and the private free tier is
+# 2,000 minutes a month. Quarter-hourly (~2,880 runs) would exceed it; half-
+# hourly (~1,440) fits. Make the repo public and this can go back to '*/15'.
+# The trip itinerary in docs/ is why it is private.
+#
+# This job is only the first half of the pipeline. It appends raw readings to
+# data/waits/ and stops; the app never reads those files. aggregate-waits folds
+# them into src/data/wait-averages.json once a day, and that is what the app
+# imports. Collecting without aggregating fills the repo and changes nothing on
+# the phones, which is exactly what happened for the first two days.
+#
+# GitHub may delay or silently drop scheduled ticks under load, so expect gaps.
+# It also DISABLES scheduled workflows after 60 days of repository inactivity,
+# and this job's own commits do not reset that clock — push something monthly.
+#
+# :07 and :37 rather than '*/30', which fires on the hour and the half hour.
+# Those are the two minutes every cron on GitHub crowds into, and a scheduled
+# run that arrives during a load spike is dropped rather than queued. The first
+# half-hourly schedule here produced no runs at all in six hours; odd minutes
+# are the documented way out. The exact minute does not matter to this job —
+# it samples queues, it does not meet a deadline.
+name: collect-waits
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-waits
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm run collect
+      - name: Commit data
+        run: |
+          git config user.name "wait-collector"
+          git config user.email "wait-collector@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || (git commit -m "data: wait times [skip ci]" && git pull --rebase && git push)

@@ -1,0 +1,63 @@
+# Turns the raw readings the collector files away into the per-hour averages the
+# app actually reads, and lets the deploy pick them up.
+#
+# Why this is a separate workflow from collect-waits, and why it runs once a day:
+#
+# The app does not read data/waits/*.ndjson. It imports src/data/wait-averages.json
+# at build time, so a reading only reaches a phone after three things happen —
+# collect appends it, aggregate folds it into an hour bucket, and Netlify rebuilds.
+# The collector does the first and nothing did the other two, so for two days the
+# raw data piled up and the app never saw a single reading of it.
+#
+# Netlify skips any commit whose message contains [skip ci], which the collector's
+# commits carry deliberately: half-hourly deploys would burn the free tier's 300
+# build minutes within days. So this job commits WITHOUT that marker, and runs
+# daily rather than half-hourly — about thirty deploys a month, which fits, and
+# an average that is a day stale is no worse than one that is an hour stale.
+#
+# 05:19 UTC is around 00:19 in Orlando: every park is shut, so a day's readings
+# are complete before they are folded up. The odd minute keeps it off the
+# contended ones, for the same reason collect-waits runs at :07 and :37.
+name: aggregate-waits
+on:
+  schedule:
+    - cron: '19 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aggregate-waits
+  cancel-in-progress: false
+
+jobs:
+  aggregate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      # The aggregator imports nothing outside node: — no install step needed.
+      - run: npm run aggregate
+      - name: Commit averages
+        run: |
+          git config user.name "wait-collector"
+          git config user.email "wait-collector@users.noreply.github.com"
+          git add src/data/wait-averages.json
+          # generatedAt alone changes on every run. Committing that and nothing
+          # else would deploy an identical app once a day for six months, so
+          # only publish when a real bucket moved.
+          if git diff --cached --quiet; then
+            echo "no change"
+            exit 0
+          fi
+          if [ -z "$(git diff --cached -U0 -- src/data/wait-averages.json | grep -E '^[+-]' | grep -vE '^[+-]{3}' | grep -v generatedAt)" ]; then
+            echo "only generatedAt moved; not deploying"
+            git reset
+            exit 0
+          fi
+          git commit -m "data: wait averages"
+          git pull --rebase
+          git push
