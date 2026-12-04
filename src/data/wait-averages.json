@@ -1,10 +1,822 @@
 {
-  "generatedAt": "2026-12-02T16:50:38.330Z",
-  "rides": 47,
-  "samples": 47,
+  "generatedAt": "2026-12-04T05:57:30.348Z",
+  "rides": 87,
+  "samples": 126,
   "hoursFilled": 0,
   "attractions": {
     "96e71193-49f0-40b2-9bba-644e530d8115": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 2
+    },
+    "1e16afdd-15e3-4e4a-b3af-8aeebd7534f8": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "25d47d04-a917-405a-9904-9be2b499b2dd": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "37989fb7-5576-4247-bd6e-e981bc70cca2": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "625a3cc3-7d7e-468b-96fe-1ec00df7b739": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "70ac72a3-9675-4c41-a1b1-e4801072927a": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "7288f24a-396e-4eeb-bb3b-4a90e65269f2": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "750939c5-a69e-408a-8d55-66c272fa265e": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "7e70bc9e-7dce-4dd2-8823-57b8d6ec7570": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "91cae293-64f8-48b6-88ec-02dcfcdd1f91": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "ec25d9a7-b4d4-4ebf-a6c4-c18389351764": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "f0750e5e-7629-4c53-99d2-e0924a8afeed": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "144450b9-4574-46be-abdf-4b1ca8974d9d": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "2365495a-790b-4a41-831e-65592c8a4359": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "23b613e0-ae83-455b-9163-231bdbd5c427": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "2f95b213-daaa-4370-8349-c2cd57be470e": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "370ba4d1-f199-4dc2-be6d-6bb09b442891": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "3cb52134-e9d6-4212-83c8-3ce1321dcb05": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "3daca54f-50f0-44e9-a993-d706ce7520a0": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "578bbd12-1975-4ec3-9879-ea641c780342": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "61079a31-4165-4fb0-b36f-c01c5971f80a": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "6af80308-647d-4d8b-bcf6-37517a93bdbc": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "6be23178-7d00-4884-9e88-76787da1df86": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "905d7888-b866-4e74-90d1-07fc6ef6706f": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "b1e94e05-b360-4e3f-be8a-2a3744a97f97": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "b4445a1c-4d5c-4fca-a04a-f8867f1b6619": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "b694d5a5-155e-4796-af7e-5dbdcf3deba4": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "b73e3256-9ee0-439e-9a3b-ffed287e10bb": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "fa743143-281b-4b5b-b87b-d49fcb006772": {
       "hours": [
         null,
         null,
@@ -60,7 +872,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "07143999-bacd-475f-a00b-8cc476204aff": {
       "hours": [
@@ -89,7 +901,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "0c6a9af8-c006-4849-8475-1a6925e8f7d4": {
       "hours": [
@@ -118,7 +930,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "1fda5e1f-8712-4165-a81d-ad74eef3e8ee": {
       "hours": [
@@ -147,7 +959,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "281bc9e6-b208-4a70-85d2-0fb749c7658b": {
       "hours": [
@@ -205,7 +1017,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "447033ce-ee1f-4cca-bb12-47d22583ac12": {
       "hours": [
@@ -234,7 +1046,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "76caa8d0-f54b-4601-9d57-a7f1ddc02af4": {
       "hours": [
@@ -263,7 +1075,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "c6b1b8cf-55ef-416c-b00d-e469993617b0": {
       "hours": [
@@ -292,7 +1104,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "dbc4f0d8-fdef-4dfc-a1c2-33917f742f40": {
       "hours": [
@@ -350,7 +1162,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "eaca831d-bcbb-4a1e-9bf0-6ea97ccc88e0": {
       "hours": [
@@ -379,7 +1191,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "0c03077c-fba3-4718-a8a3-ba23dc21e984": {
       "hours": [
@@ -408,7 +1220,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "2590c5e5-0b2a-491b-9cec-ab4586f270c2": {
       "hours": [
@@ -437,7 +1249,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "2d362520-d4e5-4c7c-9aa0-757bacc2a780": {
       "hours": [
@@ -495,7 +1307,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "95cbadb6-3bdc-4e08-abce-dba9856676dc": {
       "hours": [
@@ -524,7 +1336,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "ac87a612-ca6b-4478-84e3-c3ac12bf34ca": {
       "hours": [
@@ -553,7 +1365,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "aeebb24f-5032-4695-a821-6d62ed18fcb8": {
       "hours": [
@@ -582,7 +1394,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "b22de3c6-6c1c-467f-8ae7-b4f1ae3dcd5f": {
       "hours": [
@@ -611,9 +1423,38 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "e3b5dbf4-9424-4831-bb56-d46db73c55b3": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 2
+    },
+    "5937e6c0-3018-4341-8af4-9bf71129c362": {
       "hours": [
         null,
         null,
@@ -727,7 +1568,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "33e1e7c0-2257-4259-8050-1e5a6cbf18c1": {
       "hours": [
@@ -756,7 +1597,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "3ad99562-4270-4ba0-968b-24f0f67bbb68": {
       "hours": [
@@ -785,7 +1626,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "7859533b-4092-4062-b708-f0c0b4a6203c": {
       "hours": [
@@ -814,7 +1655,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "7f21378f-6df5-4d5b-b70a-e39464e7553b": {
       "hours": [
@@ -843,7 +1684,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "8c1281d1-5bac-48a7-998d-78a4335451ef": {
       "hours": [
@@ -872,7 +1713,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "97c30d9b-7cf4-4e1d-b2e7-5fabc692e61f": {
       "hours": [
@@ -901,9 +1742,299 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "b981b294-bc17-4296-9dbd-4dd037f418d8": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "1a8ea967-229a-42a0-8290-59b036c84e14": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "1b15c77b-0311-4171-8e59-7f38e6d60754": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "24cf863c-b6ba-4826-a056-0b698989cbf7": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "32e01181-9a5f-4936-8a77-0dace1de836c": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "4f391f0e-52be-4f9d-99d6-b3ae0373b43c": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "64a6915f-a835-4226-ba5c-8389fc4cade3": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "7a5af3b7-9bc1-4962-92d0-3ea9c9ce35f0": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "d58d9262-ec95-4161-80a0-07ca43b2f5f3": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "d5dfc051-f951-40ac-8774-3e9961331ab9": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 1
+    },
+    "e7976e25-4322-4587-8ded-fb1d9dcbb83c": {
       "hours": [
         null,
         null,
@@ -988,7 +2119,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "22f48b73-01df-460e-8969-9eb2b4ae836c": {
       "hours": [
@@ -1017,7 +2148,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "37ae57c5-feaf-4e47-8f27-4b385be200f0": {
       "hours": [
@@ -1046,7 +2177,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "480fde8f-fe58-4bfb-b3ab-052a39d4db7c": {
       "hours": [
@@ -1075,7 +2206,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "57acb522-a6fc-4aa4-a80e-21f21f317250": {
       "hours": [
@@ -1104,7 +2235,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "5b6475ad-4e9a-4793-b841-501aa382c9c0": {
       "hours": [
@@ -1133,7 +2264,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "61fb49f8-e62f-4e1c-ae0e-8ab9929037bc": {
       "hours": [
@@ -1162,7 +2293,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "75449e85-c410-4cef-a368-9d2ea5d52b58": {
       "hours": [
@@ -1191,7 +2322,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "81b15dfd-cf6a-466f-be59-3dd65d2a2807": {
       "hours": [
@@ -1220,7 +2351,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "8d7ccdb1-a22b-4e26-8dc8-65b1938ed5f0": {
       "hours": [
@@ -1249,7 +2380,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "8f353879-d6ac-4211-9352-4029efb47c18": {
       "hours": [
@@ -1278,7 +2409,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "e3549451-b284-453d-9c31-e3b1207abd79": {
       "hours": [
@@ -1336,9 +2467,38 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "fb076275-0570-4d62-b2a9-4d6515130fa3": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 2
+    },
+    "8c8cd77d-97f6-4309-b285-42aad90e9f15": {
       "hours": [
         null,
         null,
