@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-12T20:44:53.606Z",
+  "generatedAt": "2026-12-13T19:56:09.039Z",
   "rides": 91,
-  "samples": 958,
+  "samples": 964,
   "hoursFilled": 0,
   "attractions": {
     "96e71193-49f0-40b2-9bba-644e530d8115": {
@@ -1220,7 +1220,7 @@
         null,
         null
       ],
-      "samples": 10
+      "samples": 11
     },
     "2590c5e5-0b2a-491b-9cec-ab4586f270c2": {
       "hours": [
@@ -1249,7 +1249,7 @@
         null,
         null
       ],
-      "samples": 12
+      "samples": 13
     },
     "2d362520-d4e5-4c7c-9aa0-757bacc2a780": {
       "hours": [
@@ -1307,7 +1307,7 @@
         null,
         null
       ],
-      "samples": 7
+      "samples": 8
     },
     "95cbadb6-3bdc-4e08-abce-dba9856676dc": {
       "hours": [
@@ -1336,7 +1336,7 @@
         null,
         null
       ],
-      "samples": 12
+      "samples": 13
     },
     "ac87a612-ca6b-4478-84e3-c3ac12bf34ca": {
       "hours": [
@@ -1365,7 +1365,7 @@
         null,
         null
       ],
-      "samples": 12
+      "samples": 13
     },
     "aeebb24f-5032-4695-a821-6d62ed18fcb8": {
       "hours": [
@@ -1539,7 +1539,7 @@
         null,
         null
       ],
-      "samples": 1
+      "samples": 2
     },
     "0c5a4bc9-d1b6-4ebe-b7c5-b12d9273875f": {
       "hours": [
