@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T10:49:50.660Z",
+  "generatedAt": "2026-12-21T12:58:36.832Z",
   "rides": 96,
-  "samples": 2055,
-  "hoursFilled": 338,
+  "samples": 2321,
+  "hoursFilled": 355,
   "attractions": {
     "96e71193-49f0-40b2-9bba-644e530d8115": {
       "hours": [
@@ -17,11 +17,11 @@
         null,
         null,
         null,
-        5,
+        8,
         null,
         null,
         30,
-        17,
+        21,
         null,
         null,
         8,
@@ -31,7 +31,7 @@
         null,
         null
       ],
-      "samples": 24
+      "samples": 27
     },
     "1e16afdd-15e3-4e4a-b3af-8aeebd7534f8": {
       "hours": [
@@ -46,11 +46,11 @@
         null,
         null,
         null,
-        14,
+        18,
         null,
         null,
         37,
-        25,
+        35,
         null,
         null,
         31,
@@ -60,183 +60,9 @@
         null,
         null
       ],
-      "samples": 25
+      "samples": 28
     },
     "25d47d04-a917-405a-9904-9be2b499b2dd": {
-      "hours": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        8,
-        null,
-        null,
-        8,
-        5,
-        null,
-        null,
-        8,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "samples": 27
-    },
-    "37989fb7-5576-4247-bd6e-e981bc70cca2": {
-      "hours": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        5,
-        null,
-        null,
-        40,
-        30,
-        null,
-        null,
-        16,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "samples": 24
-    },
-    "625a3cc3-7d7e-468b-96fe-1ec00df7b739": {
-      "hours": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        20,
-        null,
-        null,
-        22,
-        20,
-        null,
-        null,
-        26,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "samples": 27
-    },
-    "70ac72a3-9675-4c41-a1b1-e4801072927a": {
-      "hours": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        31,
-        null,
-        null,
-        62,
-        45,
-        null,
-        null,
-        28,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "samples": 27
-    },
-    "7288f24a-396e-4eeb-bb3b-4a90e65269f2": {
-      "hours": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        49,
-        null,
-        null,
-        35,
-        17,
-        null,
-        null,
-        20,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "samples": 27
-    },
-    "750939c5-a69e-408a-8d55-66c272fa265e": {
-      "hours": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        29,
-        null,
-        null,
-        35,
-        13,
-        null,
-        null,
-        16,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "samples": 27
-    },
-    "7e70bc9e-7dce-4dd2-8823-57b8d6ec7570": {
       "hours": [
         null,
         null,
@@ -252,49 +78,20 @@
         11,
         null,
         null,
-        25,
-        25,
-        null,
-        null,
-        13,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "samples": 27
-    },
-    "91cae293-64f8-48b6-88ec-02dcfcdd1f91": {
-      "hours": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
+        8,
+        9,
         null,
         null,
         9,
         null,
         null,
         null,
-        20,
-        null,
-        null,
-        14,
-        null,
-        null,
-        null,
         null,
         null
       ],
-      "samples": 26
+      "samples": 30
     },
-    "ec25d9a7-b4d4-4ebf-a6c4-c18389351764": {
+    "37989fb7-5576-4247-bd6e-e981bc70cca2": {
       "hours": [
         null,
         null,
@@ -310,18 +107,221 @@
         10,
         null,
         null,
-        35,
-        33,
-        null,
-        null,
         40,
+        36,
+        null,
+        null,
+        20,
         null,
         null,
         null,
         null,
         null
       ],
-      "samples": 26
+      "samples": 27
+    },
+    "625a3cc3-7d7e-468b-96fe-1ec00df7b739": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        26,
+        null,
+        null,
+        22,
+        18,
+        null,
+        null,
+        24,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 30
+    },
+    "70ac72a3-9675-4c41-a1b1-e4801072927a": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        37,
+        null,
+        null,
+        62,
+        59,
+        null,
+        null,
+        34,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 30
+    },
+    "7288f24a-396e-4eeb-bb3b-4a90e65269f2": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        51,
+        null,
+        null,
+        35,
+        24,
+        null,
+        null,
+        28,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 30
+    },
+    "750939c5-a69e-408a-8d55-66c272fa265e": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        31,
+        null,
+        null,
+        35,
+        21,
+        null,
+        null,
+        25,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 30
+    },
+    "7e70bc9e-7dce-4dd2-8823-57b8d6ec7570": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        17,
+        null,
+        null,
+        25,
+        29,
+        null,
+        null,
+        14,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 30
+    },
+    "91cae293-64f8-48b6-88ec-02dcfcdd1f91": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        14,
+        null,
+        null,
+        null,
+        28,
+        null,
+        null,
+        16,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 29
+    },
+    "ec25d9a7-b4d4-4ebf-a6c4-c18389351764": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        23,
+        null,
+        null,
+        35,
+        38,
+        null,
+        null,
+        45,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 29
     },
     "f0750e5e-7629-4c53-99d2-e0924a8afeed": {
       "hours": [
@@ -340,17 +340,17 @@
         null,
         null,
         37,
-        40,
+        44,
         null,
         null,
-        29,
+        36,
         null,
         null,
         null,
         null,
         null
       ],
-      "samples": 26
+      "samples": 29
     },
     "f44a531c-09cf-40c4-b2d4-236e8a9285dc": {
       "hours": [
@@ -394,21 +394,21 @@
         null,
         null,
         null,
-        14,
+        15,
         null,
         null,
         65,
-        37,
+        43,
         null,
         null,
-        13,
+        16,
         null,
         null,
         null,
         null,
         null
       ],
-      "samples": 26
+      "samples": 29
     },
     "2365495a-790b-4a41-831e-65592c8a4359": {
       "hours": [
@@ -423,21 +423,21 @@
         null,
         null,
         null,
+        20,
+        null,
+        null,
+        null,
         14,
         null,
         null,
-        null,
-        7,
-        null,
-        null,
-        13,
+        14,
         null,
         null,
         null,
         null,
         null
       ],
-      "samples": 25
+      "samples": 28
     },
     "23b613e0-ae83-455b-9163-231bdbd5c427": {
       "hours": [
@@ -452,21 +452,21 @@
         null,
         null,
         null,
-        49,
+        54,
         null,
         null,
         40,
-        23,
+        34,
         null,
         null,
-        15,
+        19,
         null,
         null,
         null,
         null,
         null
       ],
-      "samples": 26
+      "samples": 29
     },
     "2f95b213-daaa-4370-8349-c2cd57be470e": {
       "hours": [
@@ -481,21 +481,21 @@
         null,
         null,
         null,
-        18,
+        20,
         null,
         null,
         8,
-        13,
+        20,
         null,
         null,
-        18,
+        16,
         null,
         null,
         null,
         null,
         null
       ],
-      "samples": 28
+      "samples": 31
     },
     "370ba4d1-f199-4dc2-be6d-6bb09b442891": {
       "hours": [
@@ -514,17 +514,17 @@
         null,
         null,
         47,
+        32,
         null,
         null,
-        null,
-        11,
+        15,
         null,
         null,
         null,
         null,
         null
       ],
-      "samples": 24
+      "samples": 26
     },
     "3cb52134-e9d6-4212-83c8-3ce1321dcb05": {
       "hours": [
@@ -539,11 +539,11 @@
         null,
         null,
         null,
+        11,
+        null,
+        null,
+        null,
         8,
-        null,
-        null,
-        null,
-        5,
         null,
         null,
         8,
@@ -553,7 +553,7 @@
         null,
         null
       ],
-      "samples": 25
+      "samples": 28
     },
     "3daca54f-50f0-44e9-a993-d706ce7520a0": {
       "hours": [
@@ -568,21 +568,21 @@
         null,
         null,
         null,
-        30,
+        34,
         null,
         null,
         47,
-        37,
+        38,
         null,
         null,
-        20,
+        22,
         null,
         null,
         null,
         null,
         null
       ],
-      "samples": 24
+      "samples": 27
     },
     "578bbd12-1975-4ec3-9879-ea641c780342": {
       "hours": [
@@ -601,17 +601,17 @@
         null,
         null,
         78,
-        72,
+        79,
         null,
         null,
-        69,
+        79,
         null,
         null,
         null,
         null,
         null
       ],
-      "samples": 25
+      "samples": 27
     },
     "61079a31-4165-4fb0-b36f-c01c5971f80a": {
       "hours": [
@@ -626,21 +626,21 @@
         null,
         null,
         null,
-        48,
+        62,
         null,
         null,
         null,
-        58,
+        63,
         null,
         null,
-        51,
+        63,
         null,
         null,
         null,
         null,
         null
       ],
-      "samples": 26
+      "samples": 29
     },
     "6af80308-647d-4d8b-bcf6-37517a93bdbc": {
       "hours": [
@@ -655,11 +655,11 @@
         null,
         null,
         null,
-        33,
+        38,
         null,
         null,
         28,
-        22,
+        26,
         null,
         null,
         15,
@@ -669,7 +669,7 @@
         null,
         null
       ],
-      "samples": 28
+      "samples": 31
     },
     "6be23178-7d00-4884-9e88-76787da1df86": {
       "hours": [
@@ -684,21 +684,21 @@
         null,
         null,
         null,
-        40,
+        45,
         null,
         null,
         30,
-        18,
+        33,
         null,
         null,
-        18,
+        21,
         null,
         null,
         null,
         null,
         null
       ],
-      "samples": 27
+      "samples": 30
     },
     "905d7888-b866-4e74-90d1-07fc6ef6706f": {
       "hours": [
@@ -717,7 +717,7 @@
         null,
         null,
         10,
-        5,
+        6,
         null,
         null,
         5,
@@ -727,7 +727,7 @@
         null,
         null
       ],
-      "samples": 22
+      "samples": 25
     },
     "b1e94e05-b360-4e3f-be8a-2a3744a97f97": {
       "hours": [
@@ -742,21 +742,21 @@
         null,
         null,
         null,
-        19,
+        23,
         null,
         null,
         32,
+        20,
+        null,
+        null,
         10,
-        null,
-        null,
-        11,
         null,
         null,
         null,
         null,
         null
       ],
-      "samples": 27
+      "samples": 30
     },
     "b4445a1c-4d5c-4fca-a04a-f8867f1b6619": {
       "hours": [
@@ -785,7 +785,7 @@
         null,
         null
       ],
-      "samples": 16
+      "samples": 18
     },
     "b694d5a5-155e-4796-af7e-5dbdcf3deba4": {
       "hours": [
@@ -804,17 +804,17 @@
         null,
         null,
         10,
-        5,
+        6,
         null,
         null,
-        null,
+        7,
         null,
         null,
         null,
         null,
         null
       ],
-      "samples": 24
+      "samples": 27
     },
     "b73e3256-9ee0-439e-9a3b-ffed287e10bb": {
       "hours": [
@@ -829,21 +829,21 @@
         null,
         null,
         null,
-        20,
+        26,
         null,
         null,
         32,
-        20,
+        28,
         null,
         null,
-        30,
+        34,
         null,
         null,
         null,
         null,
         null
       ],
-      "samples": 26
+      "samples": 29
     },
     "fa743143-281b-4b5b-b87b-d49fcb006772": {
       "hours": [
@@ -858,11 +858,11 @@
         null,
         null,
         null,
-        33,
+        35,
         null,
         null,
         22,
-        20,
+        21,
         null,
         null,
         24,
@@ -872,9 +872,241 @@
         null,
         null
       ],
-      "samples": 26
+      "samples": 29
     },
     "00feb57b-4fcc-48bc-9490-c9af71f30c1c": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        65,
+        null,
+        null,
+        53,
+        null,
+        null,
+        null,
+        30,
+        20,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 28
+    },
+    "07143999-bacd-475f-a00b-8cc476204aff": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        8,
+        null,
+        null,
+        15,
+        24,
+        null,
+        null,
+        37,
+        33,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 27
+    },
+    "0c6a9af8-c006-4849-8475-1a6925e8f7d4": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        10,
+        null,
+        null,
+        7,
+        6,
+        null,
+        null,
+        7,
+        7,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 32
+    },
+    "1fda5e1f-8712-4165-a81d-ad74eef3e8ee": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        18,
+        null,
+        null,
+        28,
+        18,
+        null,
+        null,
+        12,
+        10,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 30
+    },
+    "281bc9e6-b208-4a70-85d2-0fb749c7658b": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        8,
+        null,
+        null,
+        null,
+        5,
+        null,
+        null,
+        5,
+        5,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 28
+    },
+    "43df71bf-aa7c-46c0-925c-46f69d8bf23f": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        103,
+        null,
+        null,
+        78,
+        80,
+        null,
+        null,
+        50,
+        38,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 29
+    },
+    "447033ce-ee1f-4cca-bb12-47d22583ac12": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        34,
+        null,
+        null,
+        25,
+        20,
+        null,
+        null,
+        29,
+        27,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 31
+    },
+    "76caa8d0-f54b-4601-9d57-a7f1ddc02af4": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        45,
+        null,
+        null,
+        32,
+        31,
+        null,
+        null,
+        26,
+        8,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 31
+    },
+    "c6b1b8cf-55ef-416c-b00d-e469993617b0": {
       "hours": [
         null,
         null,
@@ -890,250 +1122,18 @@
         55,
         null,
         null,
-        53,
         null,
+        60,
         null,
         null,
-        26,
-        20,
-        null,
-        null,
-        null,
-        null
-      ],
-      "samples": 25
-    },
-    "07143999-bacd-475f-a00b-8cc476204aff": {
-      "hours": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        5,
-        null,
-        null,
-        15,
-        22,
-        null,
-        null,
-        37,
-        33,
-        null,
-        null,
-        null,
-        null
-      ],
-      "samples": 24
-    },
-    "0c6a9af8-c006-4849-8475-1a6925e8f7d4": {
-      "hours": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        8,
-        null,
-        null,
-        7,
-        7,
-        null,
-        null,
-        8,
-        7,
-        null,
-        null,
-        null,
-        null
-      ],
-      "samples": 28
-    },
-    "1fda5e1f-8712-4165-a81d-ad74eef3e8ee": {
-      "hours": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        14,
-        null,
-        null,
-        28,
-        17,
-        null,
-        null,
-        11,
-        10,
-        null,
-        null,
-        null,
-        null
-      ],
-      "samples": 26
-    },
-    "281bc9e6-b208-4a70-85d2-0fb749c7658b": {
-      "hours": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        5,
-        null,
-        null,
-        null,
-        5,
-        null,
-        null,
-        5,
-        5,
-        null,
-        null,
-        null,
-        null
-      ],
-      "samples": 24
-    },
-    "43df71bf-aa7c-46c0-925c-46f69d8bf23f": {
-      "hours": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        70,
-        null,
-        null,
-        78,
-        null,
-        null,
-        null,
-        48,
-        38,
-        null,
-        null,
-        null,
-        null
-      ],
-      "samples": 26
-    },
-    "447033ce-ee1f-4cca-bb12-47d22583ac12": {
-      "hours": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        29,
-        null,
-        null,
-        25,
-        15,
-        null,
-        null,
-        29,
-        27,
-        null,
-        null,
-        null,
-        null
-      ],
-      "samples": 27
-    },
-    "76caa8d0-f54b-4601-9d57-a7f1ddc02af4": {
-      "hours": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        44,
-        null,
-        null,
-        32,
-        25,
-        null,
-        null,
-        24,
-        8,
-        null,
-        null,
-        null,
-        null
-      ],
-      "samples": 27
-    },
-    "c6b1b8cf-55ef-416c-b00d-e469993617b0": {
-      "hours": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        47,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        29,
+        31,
         23,
         null,
         null,
         null,
         null
       ],
-      "samples": 22
+      "samples": 26
     },
     "dbc4f0d8-fdef-4dfc-a1c2-33917f742f40": {
       "hours": [
@@ -1148,21 +1148,21 @@
         null,
         null,
         null,
-        91,
+        92,
         null,
         null,
         null,
-        102,
+        114,
         null,
         null,
-        54,
+        60,
         48,
         null,
         null,
         null,
         null
       ],
-      "samples": 25
+      "samples": 29
     },
     "dd8c015d-511f-47d4-b98b-18ce15735588": {
       "hours": [
@@ -1177,21 +1177,21 @@
         null,
         null,
         null,
+        133,
         null,
         null,
         null,
+        109,
         null,
-        105,
         null,
-        null,
-        80,
+        94,
         80,
         null,
         null,
         null,
         null
       ],
-      "samples": 18
+      "samples": 22
     },
     "eaca831d-bcbb-4a1e-9bf0-6ea97ccc88e0": {
       "hours": [
@@ -1206,21 +1206,21 @@
         null,
         null,
         null,
-        39,
+        44,
         null,
         null,
         53,
-        73,
+        78,
         null,
         null,
-        44,
+        50,
         35,
         null,
         null,
         null,
         null
       ],
-      "samples": 26
+      "samples": 30
     },
     "0c03077c-fba3-4718-a8a3-ba23dc21e984": {
       "hours": [
@@ -1235,21 +1235,21 @@
         null,
         null,
         null,
-        2,
+        3,
         null,
         null,
         17,
+        12,
         null,
         null,
-        null,
-        0,
+        6,
         null,
         null,
         null,
         null,
         null
       ],
-      "samples": 21
+      "samples": 25
     },
     "2590c5e5-0b2a-491b-9cec-ab4586f270c2": {
       "hours": [
@@ -1268,17 +1268,17 @@
         null,
         null,
         13,
-        12,
+        24,
         null,
         null,
-        13,
+        15,
         20,
         null,
         null,
         null,
         null
       ],
-      "samples": 27
+      "samples": 31
     },
     "2d362520-d4e5-4c7c-9aa0-757bacc2a780": {
       "hours": [
@@ -1326,19 +1326,135 @@
         null,
         null,
         17,
-        5,
+        9,
         null,
         null,
-        15,
+        21,
         20,
         null,
         null,
         null,
         null
       ],
-      "samples": 21
+      "samples": 25
     },
     "95cbadb6-3bdc-4e08-abce-dba9856676dc": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        27,
+        null,
+        null,
+        38,
+        33,
+        null,
+        null,
+        35,
+        43,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 30
+    },
+    "ac87a612-ca6b-4478-84e3-c3ac12bf34ca": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        2,
+        null,
+        null,
+        0,
+        20,
+        null,
+        null,
+        17,
+        13,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 31
+    },
+    "aeebb24f-5032-4695-a821-6d62ed18fcb8": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        10,
+        null,
+        null,
+        38,
+        33,
+        null,
+        null,
+        32,
+        33,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 30
+    },
+    "b22de3c6-6c1c-467f-8ae7-b4f1ae3dcd5f": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        11,
+        null,
+        null,
+        22,
+        19,
+        null,
+        null,
+        14,
+        27,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 28
+    },
+    "e3b5dbf4-9424-4831-bb56-d46db73c55b3": {
       "hours": [
         null,
         null,
@@ -1354,134 +1470,18 @@
         16,
         null,
         null,
-        38,
-        18,
-        null,
-        null,
-        21,
-        43,
-        null,
-        null,
-        null,
-        null
-      ],
-      "samples": 25
-    },
-    "ac87a612-ca6b-4478-84e3-c3ac12bf34ca": {
-      "hours": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        3,
-        null,
-        null,
-        0,
-        null,
-        null,
-        null,
-        10,
-        13,
-        null,
-        null,
-        null,
-        null
-      ],
-      "samples": 26
-    },
-    "aeebb24f-5032-4695-a821-6d62ed18fcb8": {
-      "hours": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        5,
-        null,
-        null,
-        38,
-        18,
-        null,
-        null,
-        23,
-        33,
-        null,
-        null,
-        null,
-        null
-      ],
-      "samples": 26
-    },
-    "b22de3c6-6c1c-467f-8ae7-b4f1ae3dcd5f": {
-      "hours": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        5,
-        null,
-        null,
-        22,
-        10,
-        null,
-        null,
-        14,
-        27,
-        null,
-        null,
-        null,
-        null
-      ],
-      "samples": 25
-    },
-    "e3b5dbf4-9424-4831-bb56-d46db73c55b3": {
-      "hours": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        5,
-        null,
-        null,
         37,
-        22,
+        31,
         null,
         null,
-        19,
+        30,
         null,
         null,
         null,
         null,
         null
       ],
-      "samples": 25
+      "samples": 29
     },
     "5937e6c0-3018-4341-8af4-9bf71129c362": {
       "hours": [
@@ -1568,7 +1568,7 @@
         null,
         null
       ],
-      "samples": 3
+      "samples": 4
     },
     "82608ab8-4d17-42d7-85b9-509d79f48da2": {
       "hours": [
@@ -1674,17 +1674,17 @@
         null,
         null,
         null,
-        7,
+        9,
         null,
         null,
-        17,
+        28,
         17,
         null,
         null,
         null,
         null
       ],
-      "samples": 23
+      "samples": 27
     },
     "25b301aa-7e57-4aa3-b5e0-1a3ecbc66c46": {
       "hours": [
@@ -1699,21 +1699,21 @@
         null,
         null,
         null,
-        6,
+        13,
         null,
         null,
         null,
-        7,
+        18,
         null,
         null,
-        16,
+        27,
         18,
         null,
         null,
         null,
         null
       ],
-      "samples": 25
+      "samples": 29
     },
     "26bdb5e7-d2b4-4a97-a591-95df54483ca8": {
       "hours": [
@@ -1732,17 +1732,17 @@
         null,
         null,
         22,
-        13,
+        15,
         null,
         null,
-        13,
+        14,
         18,
         null,
         null,
         null,
         null
       ],
-      "samples": 24
+      "samples": 28
     },
     "33e1e7c0-2257-4259-8050-1e5a6cbf18c1": {
       "hours": [
@@ -1764,45 +1764,16 @@
         5,
         null,
         null,
-        5,
+        6,
         10,
         null,
         null,
         null,
         null
       ],
-      "samples": 26
+      "samples": 31
     },
     "3ad99562-4270-4ba0-968b-24f0f67bbb68": {
-      "hours": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        3,
-        null,
-        null,
-        28,
-        null,
-        null,
-        null,
-        8,
-        22,
-        null,
-        null,
-        null,
-        null
-      ],
-      "samples": 22
-    },
-    "7859533b-4092-4062-b708-f0c0b4a6203c": {
       "hours": [
         null,
         null,
@@ -1818,18 +1789,47 @@
         4,
         null,
         null,
-        23,
+        28,
         7,
         null,
         null,
-        12,
+        19,
+        22,
+        null,
+        null,
+        null,
+        null
+      ],
+      "samples": 26
+    },
+    "7859533b-4092-4062-b708-f0c0b4a6203c": {
+      "hours": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        3,
+        null,
+        null,
+        23,
+        13,
+        null,
+        null,
+        20,
         17,
         null,
         null,
         null,
         null
       ],
-      "samples": 25
+      "samples": 29
     },
     "7f21378f-6df5-4d5b-b70a-e39464e7553b": {
       "hours": [
@@ -1858,7 +1858,7 @@
         null,
         null
       ],
-      "samples": 21
+      "samples": 22
     },
     "8c1281d1-5bac-48a7-998d-78a4335451ef": {
       "hours": [
@@ -1873,21 +1873,21 @@
         null,
         null,
         null,
-        null,
+        5,
         null,
         null,
         10,
-        8,
+        14,
         null,
         null,
-        null,
+        28,
         15,
         null,
         null,
         null,
         null
       ],
-      "samples": 18
+      "samples": 21
     },
     "97c30d9b-7cf4-4e1d-b2e7-5fabc692e61f": {
       "hours": [
@@ -1902,21 +1902,21 @@
         null,
         null,
         null,
-        null,
+        18,
         null,
         null,
         32,
         20,
         null,
         null,
-        30,
+        28,
         30,
         null,
         null,
         null,
         null
       ],
-      "samples": 21
+      "samples": 23
     },
     "b981b294-bc17-4296-9dbd-4dd037f418d8": {
       "hours": [
@@ -1931,7 +1931,7 @@
         null,
         null,
         null,
-        null,
+        22,
         null,
         null,
         null,
@@ -1945,7 +1945,7 @@
         null,
         null
       ],
-      "samples": 17
+      "samples": 18
     },
     "5243414a-349f-4595-85c9-327414c00b08": {
       "hours": [
@@ -1964,7 +1964,7 @@
         null,
         null,
         null,
-        null,
+        5,
         null,
         null,
         null,
@@ -1974,7 +1974,7 @@
         null,
         null
       ],
-      "samples": 12
+      "samples": 14
     },
     "b1ec4db8-83f4-4ba4-b237-3499e73ab358": {
       "hours": [
@@ -1996,14 +1996,14 @@
         null,
         null,
         null,
-        6,
+        11,
         null,
         null,
         null,
         null,
         null
       ],
-      "samples": 8
+      "samples": 9
     },
     "1a8ea967-229a-42a0-8290-59b036c84e14": {
       "hours": [
@@ -2032,7 +2032,7 @@
         null,
         null
       ],
-      "samples": 16
+      "samples": 18
     },
     "1b15c77b-0311-4171-8e59-7f38e6d60754": {
       "hours": [
@@ -2047,7 +2047,7 @@
         null,
         null,
         null,
-        15,
+        14,
         null,
         null,
         null,
@@ -2061,7 +2061,7 @@
         null,
         null
       ],
-      "samples": 24
+      "samples": 27
     },
     "24cf863c-b6ba-4826-a056-0b698989cbf7": {
       "hours": [
@@ -2076,21 +2076,21 @@
         null,
         null,
         null,
-        64,
+        63,
         null,
         null,
         43,
         40,
         null,
         null,
-        50,
+        48,
         null,
         null,
         null,
         null,
         null
       ],
-      "samples": 25
+      "samples": 28
     },
     "32e01181-9a5f-4936-8a77-0dace1de836c": {
       "hours": [
@@ -2105,11 +2105,11 @@
         null,
         null,
         null,
-        58,
+        56,
         null,
         null,
         38,
-        27,
+        29,
         null,
         null,
         null,
@@ -2119,7 +2119,7 @@
         null,
         null
       ],
-      "samples": 17
+      "samples": 19
     },
     "4f391f0e-52be-4f9d-99d6-b3ae0373b43c": {
       "hours": [
@@ -2138,7 +2138,7 @@
         null,
         null,
         17,
-        7,
+        9,
         null,
         null,
         null,
@@ -2148,7 +2148,7 @@
         null,
         null
       ],
-      "samples": 15
+      "samples": 17
     },
     "64a6915f-a835-4226-ba5c-8389fc4cade3": {
       "hours": [
@@ -2163,21 +2163,21 @@
         null,
         null,
         null,
-        35,
+        38,
         null,
         null,
         23,
+        23,
         null,
         null,
-        null,
-        5,
+        8,
         null,
         null,
         null,
         null,
         null
       ],
-      "samples": 21
+      "samples": 24
     },
     "7a5af3b7-9bc1-4962-92d0-3ea9c9ce35f0": {
       "hours": [
@@ -2192,21 +2192,21 @@
         null,
         null,
         null,
-        45,
+        47,
         null,
         null,
         48,
-        37,
+        39,
         null,
         null,
-        36,
+        39,
         null,
         null,
         null,
         null,
         null
       ],
-      "samples": 25
+      "samples": 28
     },
     "d58d9262-ec95-4161-80a0-07ca43b2f5f3": {
       "hours": [
@@ -2235,7 +2235,7 @@
         null,
         null
       ],
-      "samples": 17
+      "samples": 19
     },
     "d5dfc051-f951-40ac-8774-3e9961331ab9": {
       "hours": [
@@ -2250,11 +2250,11 @@
         null,
         null,
         null,
-        25,
+        26,
         null,
         null,
         37,
-        22,
+        20,
         null,
         null,
         null,
@@ -2264,7 +2264,7 @@
         null,
         null
       ],
-      "samples": 15
+      "samples": 17
     },
     "e7976e25-4322-4587-8ded-fb1d9dcbb83c": {
       "hours": [
@@ -2293,7 +2293,7 @@
         null,
         null
       ],
-      "samples": 16
+      "samples": 18
     },
     "1ab682a3-c6ce-46bb-b306-0689168b8266": {
       "hours": [
@@ -2322,7 +2322,7 @@
         null,
         null
       ],
-      "samples": 2
+      "samples": 3
     },
     "00666fe9-7774-4b53-9fb7-3d333f8aa503": {
       "hours": [
@@ -2366,21 +2366,21 @@
         null,
         null,
         null,
-        47,
+        54,
         null,
         null,
         55,
-        60,
+        61,
         null,
         null,
-        63,
+        65,
         42,
         null,
         null,
         null,
         null
       ],
-      "samples": 24
+      "samples": 27
     },
     "22f48b73-01df-460e-8969-9eb2b4ae836c": {
       "hours": [
@@ -2399,17 +2399,17 @@
         null,
         null,
         10,
+        15,
         null,
         null,
-        null,
-        16,
+        14,
         5,
         null,
         null,
         null,
         null
       ],
-      "samples": 24
+      "samples": 27
     },
     "37ae57c5-feaf-4e47-8f27-4b385be200f0": {
       "hours": [
@@ -2424,21 +2424,21 @@
         null,
         null,
         null,
-        70,
+        71,
         null,
         null,
         72,
-        null,
-        null,
-        null,
         80,
+        null,
+        null,
+        79,
         57,
         null,
         null,
         null,
         null
       ],
-      "samples": 23
+      "samples": 26
     },
     "480fde8f-fe58-4bfb-b3ab-052a39d4db7c": {
       "hours": [
@@ -2453,11 +2453,11 @@
         null,
         null,
         null,
-        31,
+        32,
         null,
         null,
         18,
-        13,
+        18,
         null,
         null,
         19,
@@ -2467,7 +2467,7 @@
         null,
         null
       ],
-      "samples": 25
+      "samples": 28
     },
     "57acb522-a6fc-4aa4-a80e-21f21f317250": {
       "hours": [
@@ -2496,7 +2496,7 @@
         null,
         null
       ],
-      "samples": 25
+      "samples": 28
     },
     "5b6475ad-4e9a-4793-b841-501aa382c9c0": {
       "hours": [
@@ -2511,21 +2511,21 @@
         null,
         null,
         null,
-        15,
+        17,
         null,
         null,
         15,
         15,
         null,
         null,
-        19,
+        18,
         20,
         null,
         null,
         null,
         null
       ],
-      "samples": 26
+      "samples": 29
     },
     "61fb49f8-e62f-4e1c-ae0e-8ab9929037bc": {
       "hours": [
@@ -2554,7 +2554,7 @@
         null,
         null
       ],
-      "samples": 24
+      "samples": 27
     },
     "75449e85-c410-4cef-a368-9d2ea5d52b58": {
       "hours": [
@@ -2573,17 +2573,17 @@
         null,
         null,
         12,
-        15,
+        14,
         null,
         null,
-        8,
+        7,
         5,
         null,
         null,
         null,
         null
       ],
-      "samples": 24
+      "samples": 27
     },
     "81b15dfd-cf6a-466f-be59-3dd65d2a2807": {
       "hours": [
@@ -2598,21 +2598,21 @@
         null,
         null,
         null,
-        30,
+        36,
         null,
         null,
         43,
-        37,
+        39,
         null,
         null,
-        40,
+        39,
         23,
         null,
         null,
         null,
         null
       ],
-      "samples": 26
+      "samples": 29
     },
     "8d7ccdb1-a22b-4e26-8dc8-65b1938ed5f0": {
       "hours": [
@@ -2627,21 +2627,21 @@
         null,
         null,
         null,
-        50,
+        52,
         null,
         null,
         67,
-        72,
+        70,
         null,
         null,
-        60,
+        58,
         52,
         null,
         null,
         null,
         null
       ],
-      "samples": 26
+      "samples": 29
     },
     "8f353879-d6ac-4211-9352-4029efb47c18": {
       "hours": [
@@ -2656,21 +2656,21 @@
         null,
         null,
         null,
-        31,
+        29,
         null,
         null,
         23,
-        33,
+        26,
         null,
         null,
-        74,
+        68,
         48,
         null,
         null,
         null,
         null
       ],
-      "samples": 26
+      "samples": 29
     },
     "e3549451-b284-453d-9c31-e3b1207abd79": {
       "hours": [
@@ -2685,21 +2685,21 @@
         null,
         null,
         null,
-        83,
+        85,
         null,
         null,
         null,
-        95,
+        93,
         null,
         null,
-        111,
+        112,
         112,
         null,
         null,
         null,
         null
       ],
-      "samples": 25
+      "samples": 28
     },
     "ee070d46-6a64-41c0-9f12-69dcfcca10a0": {
       "hours": [
@@ -2728,7 +2728,7 @@
         null,
         null
       ],
-      "samples": 23
+      "samples": 26
     },
     "fb076275-0570-4d62-b2a9-4d6515130fa3": {
       "hours": [
@@ -2747,7 +2747,7 @@
         null,
         null,
         12,
-        null,
+        10,
         null,
         null,
         6,
@@ -2757,7 +2757,7 @@
         null,
         null
       ],
-      "samples": 25
+      "samples": 27
     },
     "8c8cd77d-97f6-4309-b285-42aad90e9f15": {
       "hours": [
@@ -2772,11 +2772,11 @@
         null,
         null,
         null,
-        17,
+        18,
         null,
         null,
         17,
-        15,
+        16,
         null,
         null,
         null,
@@ -2786,7 +2786,7 @@
         null,
         null
       ],
-      "samples": 15
+      "samples": 17
     }
   }
 }
